@@ -147,7 +147,7 @@ Set the following in nmtui
 
 ![image](https://github.com/user-attachments/assets/b315abac-779d-4d40-82aa-dae1f06c34e8)
 
-Now we need to configure NAT on your firewall. Do the following commands to set it up:
+Now we need to configure NAT on your firewall. Do the following commands on the firewall to set it up:
 
 `configure`
 
@@ -162,6 +162,21 @@ Now we need to configure NAT on your firewall. Do the following commands to set 
 `commit`
 
 `save`
+
+After this go back onto web01 and ping 8.8.8.8 and if it works you did it right. 
+
+![image](https://github.com/user-attachments/assets/5bbcda36-e7ac-41de-84dd-df88a2d3ada3)
+
+## Configuring fw01 for DNS forwarding
+
+Enter the following: 
+
+![image](https://github.com/user-attachments/assets/56b54963-5bc9-4bab-9d03-bc7f0e0a3ea8)
+
+Now from web01 you should be able to ping google.com
+
+![image](https://github.com/user-attachments/assets/ae8035af-f0a8-4739-b06e-7c9c566387a6)
+
 
 
 
