@@ -177,7 +177,9 @@ Now from web01 you should be able to ping google.com
 
 ![image](https://github.com/user-attachments/assets/ae8035af-f0a8-4739-b06e-7c9c566387a6)
 
+## Configure log01
 
+CONTINUE FROM END OF PAGE 13 ON THE LAB SHHET.
 
 
 
