@@ -4,7 +4,9 @@ In this lab we will be configuring Rw01, FW01, Web01 and Log01.
 ## Box Overviews and Objectives
 
 **Rw01** 
+
 Overview: Road Warrior, this computer is on a different network from your organization. 
+
 Objective: 
 * Add a sudo user
 * configure ip, mask gateway and more
