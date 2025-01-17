@@ -143,4 +143,29 @@ Make a new root user and change the hostname upon logon:
 
 `hostnamectl set-hostname web01-benjamin`
 
+Set the following in nmtui
+
+![image](https://github.com/user-attachments/assets/b315abac-779d-4d40-82aa-dae1f06c34e8)
+
+Now we need to configure NAT on your firewall. Do the following commands to set it up:
+
+`configure`
+
+`set nat source rule 10 description "NAT FROM DMZ to WAN"`
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address 172.16.50.0/29`
+
+`set nat source rule 10 translation address masquerade`
+
+`commit`
+
+`save`
+
+
+
+
+
+
 
