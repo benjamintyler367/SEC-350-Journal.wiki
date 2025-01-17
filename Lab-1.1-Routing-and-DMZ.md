@@ -24,6 +24,29 @@ Objective:
 * Set DNS forwarding and forwarding rules
 * Set NAT rules
 
+**Web01** 
+
+Overview: This is the CentOS web server in the DMZ 
+
+Objective: 
+* Add user, set password, add to sudo (wheel) group
+* Set hostname 
+* Set ip config (static) including Gateway and DNS 
+* Set firewall rules
+* Configure as a webserver
+* Configure as rsyslog client
+
+**Log01** 
+
+Overview: This is the CentOS log server in the DMZ, for now
+
+Objective: 
+* Add user, set password, add to sudo (wheel) group
+* Set hostname 
+* Set ip config (static) including Gateway and DNS 
+* Set firewall rules
+* Configure as rsyslog client
+
 
 ## Ip assignments
 
