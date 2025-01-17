@@ -91,3 +91,13 @@ Type nmtui into your terminal and configure your network as follows (with your o
 ![image](https://github.com/user-attachments/assets/5f1f6918-84c9-4c4c-82fe-c7e1a7d5f710)
 
 Then go into the Activate a Connection section and deactviate and activate the connection. You now should be online. 
+
+## Configuring basic routing on fw01
+
+Configure your network adapters as follows
+
+![image](https://github.com/user-attachments/assets/a62bbb50-1d4f-422f-8260-a63be8789564)
+
+START WITH THE STEP AFTER "CONFIGURING BASIC ROUTING ON FW01"
+
+
