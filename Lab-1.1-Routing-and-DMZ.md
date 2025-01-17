@@ -77,6 +77,7 @@ DMZ/29: 172.16.50.5
 **Added a new user (Benjamin)**
 
 ![image](https://github.com/user-attachments/assets/ecd9da72-072e-41af-a490-7c26ebfaa9f3)
+
 Note: Tried to do it without being in sudo but sudo was needed so I ran `sudo !!` which allows me to run the previous command in sudo. 
 
 **Set your hostname**
