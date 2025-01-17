@@ -131,7 +131,16 @@ Then do `ping -c1 google.com` to test the connection configuration you just made
 ![image](https://github.com/user-attachments/assets/3fee7912-669b-44a6-bea1-f4e841ccc269)
 
 
+## Configuring web01
 
+Make a new root user and change the hostname upon logon:
 
+`adduser benjamin`
+
+`passwd benjamin` 
+
+`usermod -aG wheel benjamin` 
+
+`hostnamectl set-hostname web01-benjamin`
 
 
