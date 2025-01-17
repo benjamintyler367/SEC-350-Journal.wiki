@@ -98,6 +98,14 @@ Configure your network adapters as follows
 
 ![image](https://github.com/user-attachments/assets/a62bbb50-1d4f-422f-8260-a63be8789564)
 
-START WITH THE STEP AFTER "CONFIGURING BASIC ROUTING ON FW01"
+Enter the following to set your systems host name.
+
+![image](https://github.com/user-attachments/assets/1215bb22-9b5d-469d-aa7d-5b30b2956463)
+
+Do the following commands while in config mode in VYOS to set names for your network adapters.
+
+![image](https://github.com/user-attachments/assets/eeb47d15-401a-42a2-98af-8a14c60cff3e)
+
+Set the interfaces to the following addresses using the command `set interfaces ethernet ethX address IPADDRESS/MASK` in configure mode followed by `commit` , `save` and then `exit` .
 
 
