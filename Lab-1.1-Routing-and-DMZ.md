@@ -70,13 +70,23 @@ DMZ/29: 172.16.50.5
 
 
 ## Configuring rw01
-Secured the champuser account
+**Secured the champuser account**
+
 ![image](https://github.com/user-attachments/assets/32d85765-02de-4f36-b306-54a10805be78)
 
-Added a new user (Benjamin)
+**Added a new user (Benjamin)**
+
 ![image](https://github.com/user-attachments/assets/ecd9da72-072e-41af-a490-7c26ebfaa9f3)
 Note: Tried to do it without being in sudo but sudo was needed so I ran `sudo !!` which allows me to run the previous command in sudo. 
 
-Set your hostname
+**Set your hostname**
+
 Type `sudo hostnamectl set-hostname rw01-_your_name_here_`
 
+**Set a static IP address**
+
+Type nmtui into your terminal and configure your network as follows (with your own IP addresses) 
+
+![image](https://github.com/user-attachments/assets/5f1f6918-84c9-4c4c-82fe-c7e1a7d5f710)
+
+Then go into the Activate a Connection section and deactviate and activate the connection. You now should be online. 
