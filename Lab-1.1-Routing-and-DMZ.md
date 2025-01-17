@@ -9,10 +9,20 @@ Overview: Road Warrior, this computer is on a different network from your organi
 
 Objective: 
 * Add a sudo user
-* configure ip, mask gateway and more
-* configure the ip route to direct cerrtian traffic to the DMZ
+* Configure ip, mask gateway and more
+* Configure the ip route to direct cerrtian traffic to the DMZ
 
+**Fw01** 
 
+Overview: This is my VYOS firewall/router that connects to my SEC-350 (ISP), DMZ and LAN networks. 
+
+Objective: 
+* Add adapters to the VM 
+* Configure hostname 
+* Configure ip address config fo the three added interfaces
+* Set default routing rules 
+* Set DNS forwarding and forwarding rules
+* Set NAT rules
 
 
 ## Ip assignments
