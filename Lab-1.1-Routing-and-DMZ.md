@@ -86,7 +86,7 @@ Type `sudo hostnamectl set-hostname rw01-_your_name_here_`
 
 **Set a static IP address**
 
-Type nmtui into your terminal and configure your network as follows (with your own IP addresses) 
+Type nmtui into your terminal and configure your network as follows (with your own IP addresses), using this tool was an issue for some due to not knowing if it was installed on the machine, xubuntu installs it by default. 
 
 ![image](https://github.com/user-attachments/assets/5f1f6918-84c9-4c4c-82fe-c7e1a7d5f710)
 
@@ -179,7 +179,7 @@ Now from web01 you should be able to ping google.com
 
 ## Configure log01
 
-CONTINUE FROM END OF PAGE 13 ON THE LAB SHHET.
+
 
 
 
