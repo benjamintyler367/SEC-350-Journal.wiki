@@ -179,6 +179,95 @@ Now from web01 you should be able to ping google.com
 
 ## Configure log01
 
+To configure log01-benjmain I used the `nmtui` command to get into network manager to configure the hostname and networking. You can change the hostname in `nmtui` by going into the `set hostname` menu, to activate a connection after editing it go into the `activate a connection` and deactivate and reactivate the connection. Below is my networking configuration. 
+
+![image](https://github.com/user-attachments/assets/7704092a-b57e-47b7-9ec4-1cc4132b8cc3)
+
+Test the connection by typing `ping -c1 google.com` if there is 0% packet loss you're all good!
+
+make a new sudo user by doing the following commands: 
+
+`adduser benjamin` Makes the account.
+
+`passwd benjamin` Changes the password for the account. 
+
+`usermod -aG wheel benjamin` Adds the account the sudoers file, giving it super user permissions. 
+
+`su - benmjamin` This will test the permissions on the account you just made. 
+
+
+## Configuring httpd on web01
+
+Install httpd by running `sudo dnf install httpd` and replying with `y` when prompted to. 
+
+Enable and start httpd by running `sudo systemctl enable httpd` and then `sudo systemctl start httpd`.
+
+To test if its running run `sudo systemctl status httpd`. If it is running properly it should look like this: 
+
+![image](https://github.com/user-attachments/assets/3b34a31c-1b46-426e-be3b-9f1ad6482b6f)
+
+To be able to access the web interface on web01 that we just set up we will need to modify the firewall rules, we will be doing this by using `sudo firewall-cmd` commands. 
+
+See if the firewall is running by running `sudo systemctl status firewalld` if you see green test in the output you should be all good.
+
+`sudo firewall-cmd --list-all` to see all the active firewall rules. 
+
+Enter the following commands to get the firewall configured properly: 
+
+`sudo firewall-cmd --permanent --add-service=http`
+
+`sudo firewall-cmd --permanent --add-service=http`
+
+This command will reload the the firewall and apply any changes you made: `sudo firewall-cmd --reload` 
+
+`sudo firewall-cmd --list-all` to see if the changes were applied. 
+
+`sudo systemctl restart httpd` 
+
+## Testing httpd on rw01
+
+To be able to get to the page hosted on web01 form rw01 go into, edit connections > ipv4 > routes > add > enter in your information. Here is mine:
+
+![image](https://github.com/user-attachments/assets/155f1e74-8e6c-44f0-ab71-81917295248f)
+
+The first address is the address of web01 and the last one is the WAN port on fw01. 
+
+Now test it by going to the address of your web01 machine in the browser.
+
+
+## Configuring rsyslog services on log01
+
+Configure the firewall to allow UDP and TCP traffic through port 514:
+
+`sudo firewall-cmd --permanent --add-port=514/tcp`
+
+`sudo firewall-cmd --permanent --add-port=514/udp`
+
+`sudo firewall-cmd --reload`
+
+Check if rsyslog is installed by running `systemctl status rsyslog` if there's green in the output youre all good. 
+
+Modify the /etc/rsyslog.conf file to allow receiving messages over port 514/tcp/udp. Un-comment the following lines:
+
+![image](https://github.com/user-attachments/assets/0658bc1d-6462-4b5b-a70a-23496abe7cc2)
+
+Run `sudo systemctl restart rsyslog` and then `netstat -tupan : grep 514` and if you see 514 youre all good. 
+
+
+## Configuring rsyslog client on web01
+
+Install rsyslog on web01 by using the command `sudo dnf install rsyslog`.
+
+Run the following commands to, enable, start and check if its running:
+
+`sudo systemctl enable rsyslog`
+
+`sudo systemctl start rsyslog`
+
+`sudo systemctl status rsyslog` If theres green text youre all good. 
+
+Create the following file /etc/rsyslog.d/sec350.conf
+
 
 
 
