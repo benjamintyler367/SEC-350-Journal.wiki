@@ -266,13 +266,22 @@ Run the following commands to, enable, start and check if its running:
 
 `sudo systemctl status rsyslog` If theres green text youre all good. 
 
-Create the following file /etc/rsyslog.d/sec350.conf
+Create the following file /etc/rsyslog.d/sec350.conf and fill it out like this:
+
+![image](https://github.com/user-attachments/assets/6100fa8b-27cf-4f3e-8fba-c55ca37a18ed)
+
+Restart rsyslog `sudo systemctl restart rsyslog`
 
 
+## Test rsyslog messages from web01 to log01
+
+On log01 use `tail -f /var/log/messages`
+
+On web01 do `logger -t test TESTFROMWEB01TOLOG01` and the message should show up in the /var/log/messages file. 
 
 
-
-
+## rw01->SSH->web01->SSH->log01
+start here on page 21
 
 
 
