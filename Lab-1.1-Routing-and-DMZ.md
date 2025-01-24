@@ -281,7 +281,10 @@ On web01 do `logger -t test TESTFROMWEB01TOLOG01` and the message should show up
 
 
 ## rw01->SSH->web01->SSH->log01
-start here on page 21
+
+SSH from rw01 into web01 and then from web01 into log01. 
+
+If you don't know how to use ssh this lab is too hard for you so I shall not be explaining how to do this. 
 
 
 
