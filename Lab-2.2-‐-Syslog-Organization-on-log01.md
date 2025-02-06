@@ -13,5 +13,38 @@ The overall goal is to enhance system monitoring, improve log organization, and 
 
 1. Go into nmtui and change the hostname to mgmt01-benjamin and configure the networking to the following:
 
+![image](https://github.com/user-attachments/assets/325cf8c1-55ec-499e-aa64-635de209a00f)
+
+2. Make sure to create a NAT source rule for the DMZ in the firewall, Mike Ng helped me with this by providing the documentation on how to do this. I will provide the link to his documentation: https://github.com/ItsMmmike/SEC-350/wiki/FW01---Vyos-Configuration 
+
+3. Setup chrome remote desktop on the device. 
+
+
+# II. log01: Log Organization
+
+We will now be re configuring log01 so that logs shall be more effectively stored. In /etc/rsyslog.conf comment out the following lines: 
+
+![image](https://github.com/user-attachments/assets/665ef171-92fa-4515-b100-ae8cbbe40272)
+
+My lines looked a little different. 
+
+Now we will be getting the new config and putting it into our /etc/rsyslog.d directory 
+
+1. `cd /etc/rsyslog.d`
+
+2. `sudo wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`
+
+3. Now cat the file to make sure its correct `cat 03-sec350.conf`
+
+4. `systemctl restart rsyslog`
+
+5. `ls -lR --color /var/log/remote-syslog/`
+
+6. `cat /var/log/remote-syslog/web01-benjamin/2025.02.6.SEC350.log`
+
+7. `logger -t SEC350 Testing web01->log01 custom rsyslog configuration` 
+
+
+
 
 
